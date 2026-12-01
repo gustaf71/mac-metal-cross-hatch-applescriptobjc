@@ -2,6 +2,8 @@
 
 This AppleScriptObjC use core image to dissplay a approach to cross-hatching.
 
+![](/Users/f.gustafsson.user/Downloads/feather-flow-engraving.png)
+
 ```bash
 # The script lock for ImageCrossHatching.metallib in Desktop folder
 {HOME}/Desktop/ImageCrossHatching.metallib
