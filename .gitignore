@@ -1,0 +1,7 @@
+# Compiled C binaries and debug symbols
+.metallib
+.air
+
+# macOS system files
+.DS_Store
+
